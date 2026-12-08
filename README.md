@@ -5,7 +5,7 @@ Entry for the make.fun bounty **The Office One-Liner Open**
 
 ## The entry
 
-> My boss calls it quiet quitting when I stop answering emails after 6pm; I call it going home.
+> My boss called a meeting to discuss why we have too many meetings. It ran twenty minutes over.
 
 One original one-liner about office life, written to `/output/entry.txt`.
 
